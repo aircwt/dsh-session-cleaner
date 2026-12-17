@@ -1,0 +1,9 @@
+# dsh-session-cleaner bundle patch: inserts the Host plugin row into the
+# profile roster. The browser half (exports "./client") contributes the
+# sidebar panel launcher below Plugins and the central session-cleaner page.
+- insert:
+    - id: session-cleaner
+      name: 'dsh-session-cleaner'
+      config:
+        defaultRecycle: true
+        maxBatch: 500

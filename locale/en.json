@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session cleaner",
+    "description": "Adds a dedicated session-management panel below Plugins in the left sidebar. Browse every session — including archived conversations, subagents, and orphaned subagents — with search, workspace filters, sorting, and pagination. Archive, unarchive, or batch-delete sessions with optional cascading subagent selection. Reuses the dsh-delete-session safety pipeline when installed (agent quiescence, write-lease checks, and system trash by default), with optional permanent deletion or artifact quarantine, and exposes a session_cleaner agent tool. Disabling the plugin removes the panel and tool without touching session data.",
+    "detail": "docs/DETAIL.md"
+  }
+}
