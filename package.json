@@ -1,10 +1,18 @@
 {
   "name": "dsh-session-cleaner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dedicated DSH sidebar panel for browsing, filtering, paginating, archiving, and batch-deleting sessions, including archived conversations and subagent trees.",
-  "private": true,
   "type": "module",
   "license": "MIT",
+  "author": "aircwt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aircwt/dsh-session-cleaner.git"
+  },
+  "homepage": "https://github.com/aircwt/dsh-session-cleaner#readme",
+  "bugs": {
+    "url": "https://github.com/aircwt/dsh-session-cleaner/issues"
+  },
   "icon": "./icon.svg",
   "exports": {
     ".": "./index.js",
@@ -35,7 +43,8 @@
     "subagent"
   ],
   "engines": {
-    "node": ">=22"
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.3"
   },
   "scripts": {
     "test": "node --test \"test/*.test.js\""
